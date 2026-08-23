@@ -2,30 +2,38 @@
   "scripts": [
     {
       "name": "db-toolkit",
+      "category": "Database",
+      "version": "2.1.0",
+      "description": "CLI tool for database import, export, backup, and restore.",
       "url": "https://raw.githubusercontent.com/raj5222/DB-Restore-Export-Script/main/db-toolkit.sh",
       "install_path": "/usr/local/bin/db-toolkit",
-      "description": "CLI tool for database import, export, backup, and restore.",
-      "dependencies": []
+      "dependencies": ["curl"]
     },
     {
       "name": "git-record",
+      "category": "DevOps",
+      "version": "1.2.0",
+      "description": "Git reporting and CI/CD automation utility.",
       "url": "https://raw.githubusercontent.com/raj5222/Git-Reports-Script/main/git-records.sh",
       "install_path": "/usr/local/bin/git-record",
-      "description": "Git reporting and CI/CD automation utility.",
-      "dependencies": []
+      "dependencies": ["git"]
     },
     {
       "name": "vacuum",
+      "category": "System",
+      "version": "1.4.0",
+      "description": "System cleanup and performance optimization script.",
       "url": "https://raw.githubusercontent.com/raj5222/Script-Installer/main/vacuum.sh",
       "install_path": "/usr/local/bin/vacuum",
-      "description": "System cleanup and performance optimization script.",
       "dependencies": []
     },
     {
       "name": "scanRepo",
+      "category": "Utility",
+      "version": "1.1.0",
+      "description": "JavaScript/Node.js repository memory and performance scanner.",
       "url": "https://raw.githubusercontent.com/raj5222/Script-Installer/main/scanRepo.sh",
       "install_path": "/usr/local/bin/scanRepo",
-      "description": "JavaScript/Node.js repository memory and performance scanner.",
       "dependencies": []
     }
   ]
