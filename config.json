@@ -35,6 +35,15 @@
       "url": "https://raw.githubusercontent.com/raj5222/Script-Installer/main/scanRepo.sh",
       "install_path": "/usr/local/bin/scanRepo",
       "dependencies": []
-    }
+    },
+    {
+      "name": "update-adminer",
+      "category": "Database",
+      "version": "1.1.0",
+      "description": "Automated Adminer update and maintenance script for managing database administration tool installations.",
+      "url": "https://raw.githubusercontent.com/raj5222/Script-Installer/main/update-adminer.sh",
+      "install_path": "/usr/local/bin/update-adminer",
+      "dependencies": []
+  }
   ]
 }
